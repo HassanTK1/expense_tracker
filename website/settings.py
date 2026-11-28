@@ -25,8 +25,8 @@ SECRET_KEY = 'rj1pg_z^!e38@i0h^h1*8u@&ja*b3ezy)^y17l@h17-n2t29ka'
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = False
 
-ALLOWED_HOSTS = ['*', 'expensetracker-hassan-eece439.azurewebsites.net']
-CSRF_TRUSTED_ORIGINS = ['https://expensetracker-hassan-eece439.azurewebsites.net']
+ALLOWED_HOSTS = ['*', 'expensetracker-hassan-eece439-c5e7edcqgte7fhac.westus3-01.azurewebsites.net']
+CSRF_TRUSTED_ORIGINS = ['https://expensetracker-hassan-eece439-c5e7edcqgte7fhac.westus3-01.azurewebsites.net']
 
 # Application definition
 
